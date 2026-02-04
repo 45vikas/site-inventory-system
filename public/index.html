@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Construction Site Inventory</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h2>🏗️ Construction Site Inventory System</h2>
+  </header>
+
+  <div class="container">
+    <h3>Add Material / Supply</h3>
+    <input id="name" placeholder="Material Name (Cement, Steel)" />
+    <input id="quantity" type="number" placeholder="Quantity" />
+    <input id="location" placeholder="Storage Location (Site A)" />
+    <button onclick="addItem()">Add Item</button>
+
+    <h3>Inventory List</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>Material</th>
+          <th>Quantity</th>
+          <th>Location</th>
+          <th>Status</th>
+          <th>Update</th>
+        </tr>
+      </thead>
+      <tbody id="inventoryList"></tbody>
+    </table>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
